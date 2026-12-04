@@ -68,6 +68,12 @@ java -Dchronicle.file=incident.txt -jar build/libs/chronicle-1.0.0.jar list
 Приложение рассчитано на один процесс записи, не на одновременные запуски.
 При ошибке команда завершается с кодом 1 и сообщением в stderr.
 
+```sh
+java -jar build/libs/chronicle-1.0.0.jar list --limit 5
+```
+
+Команда выводит последние пять записей активного журнала в порядке их расположения в файле.
+
 ## Разработка
 
 Правила коммитов описаны в [CONTRIBUTING.md](CONTRIBUTING.md).
